@@ -9,5 +9,4 @@ run_worker_first = true
 
 binding = "DB"
 database_name = "rorraxy_db"
-
 database_id = "YOUR_D1_DATABASE_ID"
