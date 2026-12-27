@@ -214,7 +214,6 @@ function normalizePath(p) {
   const clean = String(p || '/office').trim();
   return clean.startsWith('/') ? clean : `/${clean}`;
 }
-
 function corsHeaders() {
   return {
     'access-control-allow-origin': '*',
@@ -222,7 +221,6 @@ function corsHeaders() {
     'access-control-allow-headers': 'content-type',
   };
 }
-
 function jsonResponse(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
